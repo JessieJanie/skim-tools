@@ -20,9 +20,13 @@ USDC on Base**, paid automatically over HTTP 402 — no signup, no API key.
 | Haystack | `pip install skim-haystack` | [skim-haystack on PyPI](https://pypi.org/project/skim-haystack/) |
 | Mastra (TypeScript) | `npm install mastra-skim` | [mastra-skim on npm](https://www.npmjs.com/package/mastra-skim) |
 | Coinbase agentic wallet | `npx awal x402 pay ...` | [agentic-wallet-skills](https://github.com/coinbase/agentic-wallet-skills) |
-| Plain JavaScript | `npm install x402-axios viem axios` | [examples/js-x402-axios.mjs](./examples/js-x402-axios.mjs) |
+| Plain JavaScript | `npm install x402-axios@1.2.0 viem axios` † | [examples/js-x402-axios.mjs](./examples/js-x402-axios.mjs) |
 | Plain Python | `pip install 'x402[evm]' requests eth-account` | [examples/python-x402.py](./examples/python-x402.py) |
 | Just curl | — | [examples/curl-402.sh](./examples/curl-402.sh) |
+
+† Pin `x402-axios@1.2.0` for now: 1.2.1 depends on an `x402` version that was
+never published to npm, so a plain install fails. Remove the pin once upstream
+ships a fixed release.
 
 Every integration needs the same single credential: a Base wallet funded with
 a little USDC, supplied as the `SKIM_WALLET_PRIVATE_KEY` environment variable.
