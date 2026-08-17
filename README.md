@@ -1,9 +1,10 @@
 # Skim Tools
 
 Every way to plug [Skim](https://skim402.com) into your agent stack, in one
-place. Skim is the x402-native clean reader API: send a URL, get back
-agent-ready Markdown plus structured metadata. Each call costs **$0.002 in
-USDC on Base**, paid automatically over HTTP 402 — no signup, no API key.
+place. Send a URL, get back agent-ready Markdown plus structured metadata.
+**Two ways to pay — your choice:**
+- **Card plan (API key):** free tier (1,000 reads/month) or paid plans from $15/mo → [skim402.com/pricing](https://skim402.com/pricing)
+- **x402 wallet:** $0.002 per call in USDC on Base, no account needed → [skim402.com/wallet](https://skim402.com/wallet)
 
 > Try it free in your browser first: <https://freeskims.skim402.com> — 10 free
 > skims a day, no wallet needed.
@@ -28,13 +29,14 @@ USDC on Base**, paid automatically over HTTP 402 — no signup, no API key.
 never published to npm, so a plain install fails. Remove the pin once upstream
 ships a fixed release.
 
-Every integration needs the same single credential: a Base wallet funded with
-a little USDC, supplied as the `SKIM_WALLET_PRIVATE_KEY` environment variable.
-$1 funds roughly 500 reads. Wallet setup walkthrough:
-<https://skim402.com/wallet>.
+**Card plan path** — set `SKIM_API_KEY=sk402_YOUR_KEY` (or pass
+`Authorization: Bearer sk402_YOUR_KEY`). Get a key at
+[skim402.com/pricing](https://skim402.com/pricing).
 
-**Use a fresh, dedicated wallet — never your personal one.** The key signs
-$0.002 payment authorizations locally; treat it like a hot wallet for tolls.
+**x402 wallet path** — set `SKIM_WALLET_PRIVATE_KEY` to a Base wallet private
+key funded with a little USDC. $1 funds roughly 500 reads. Use a fresh,
+dedicated wallet — never your personal one. Wallet setup:
+[skim402.com/wallet](https://skim402.com/wallet).
 
 ## The API in one paragraph
 
