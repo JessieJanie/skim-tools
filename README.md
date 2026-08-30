@@ -1,14 +1,18 @@
 # Skim Tools
 
 Every way to plug [Skim](https://skim402.com) into your agent stack, in one
-place. Send a URL, get back agent-ready Markdown plus structured metadata.
-**Two ways to pay — your choice:**
-- **Card plan (API key):** free tier (1,000 reads/month) or paid plans from $15/mo → [skim402.com/pricing](https://skim402.com/pricing)
-- **x402 wallet:** $0.002 per call in USDC on Base, no account needed → [skim402.com/wallet](https://skim402.com/wallet)
+place. Skim is more than a simple reader: clean Markdown is typically ~4x
+smaller than raw HTML in measured comparisons, and the full platform supports
+clean single and batch reads, JavaScript/browser rendering, structured extraction,
+site crawling, PDFs, page-change watches, and curated Signals.
 
-> Try it free in your browser first: <https://freeskims.skim402.com> — 10 free
-> skims a day, no wallet needed.
+**Recommended setup: card plan with API key.** Start with the free tier or choose
+a paid plan at [skim402.com/pricing](https://skim402.com/pricing). Wallet/x402
+remains available as an optional pay-per-call path for integrations built for it.
 
+> Evaluate Skim before wiring an agent: use the [Playground](https://skim402.com/playground)
+> for a quick read or the [Workbench](https://skim402.com/workbench) for batches,
+> extraction, crawl, PDFs, watches, and Signals.
 ## Pick your stack
 
 | You use | Install | Package |
