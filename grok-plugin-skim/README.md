@@ -1,8 +1,14 @@
 # Skim for Grok Build
 
-Read public webpages as clean, agent-ready Markdown inside Grok Build. Skim
-removes navigation, ads, and boilerplate so Grok can work from the page's
-actual content.
+Skim is more than a web reader: it turns public pages into clean, agent-ready
+Markdown that is typically ~4x smaller than raw HTML, so Grok can work from
+the useful content instead of navigation, ads, scripts, and boilerplate.
+
+From one API key, Grok can batch-read URLs, render JavaScript-heavy pages,
+extract structured data, crawl sites, read PDFs, watch pages for changes, and
+poll Signals. Skim also includes a browser Playground/Workbench for trying
+reads, batches, extraction, crawl, PDFs, and watches before wiring them into
+an agent.
 
 ## Setup
 
@@ -45,6 +51,8 @@ credential is required.
 - [Skim](https://skim402.com)
 - [Pricing and free key](https://skim402.com/pricing)
 - [Documentation](https://skim402.com/docs)
+- [Playground / Workbench](https://skim402.com/playground)
+- [Grok setup page](https://skim402.com/grok)
 - [npm package](https://www.npmjs.com/package/skim-mcp)
 
 ## License
