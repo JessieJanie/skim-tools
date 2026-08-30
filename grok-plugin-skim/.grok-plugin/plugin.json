@@ -1,7 +1,7 @@
 {
   "name": "skim",
   "version": "0.2.5",
-  "description": "Read public webpages as clean, agent-ready Markdown with Skim.",
+  "description": "More than a web reader: turn public pages into clean Markdown, typically ~4x smaller than raw HTML; batch-read URLs, render JavaScript-heavy pages, extract structured data, crawl sites, read PDFs, watch pages for changes, poll Signals, and use the browser Playground/Workbench.",
   "author": {
     "name": "Skim",
     "url": "https://skim402.com"
