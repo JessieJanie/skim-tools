@@ -1,0 +1,20 @@
+{
+  "name": "skim",
+  "version": "0.2.5",
+  "description": "Read public webpages as clean, agent-ready Markdown with Skim.",
+  "author": {
+    "name": "Skim",
+    "url": "https://skim402.com"
+  },
+  "homepage": "https://skim402.com",
+  "repository": "https://github.com/JessieJanie/skim-tools",
+  "license": "MIT",
+  "keywords": [
+    "skim",
+    "skim reader",
+    "skim402",
+    "clean web reader",
+    "webpage markdown"
+  ],
+  "logo": "assets/logo.svg"
+}
